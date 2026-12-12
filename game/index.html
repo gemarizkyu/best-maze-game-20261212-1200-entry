@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Labyrinth — a maze of moon shards</title>
+<meta name="description" content="Carry a lantern through three procedurally grown labyrinths, gather the Moon Shards, dodge the wisps, and slip out through the Moon Gate.">
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #070b16; }
+  body { display: grid; place-items: center; font-family: Georgia, 'Times New Roman', serif; }
+  #game { display: block; width: 100vw; height: 100vh; object-fit: contain; touch-action: none; cursor: crosshair; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Lantern Labyrinth: move with arrow keys, WASD, or click a corridor to walk there"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<noscript><p style="color:#eef2fb">Lantern Labyrinth needs JavaScript to light the lantern.</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
