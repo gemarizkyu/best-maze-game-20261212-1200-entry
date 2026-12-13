@@ -1,3 +1,13 @@
+// Lantern Labyrinth — entrypoint for best-maze-game-20261212-1200.
+// The playable game lives under game/: a keeper carries a lantern through
+// three maze depths, gathering Moon Shards while wisps drift the corridors,
+// and an inked minimap fills in only where the light has already been.
+// This file is the hand-in program: it stages game/ and screenshots/ into
+// the output directory and writes the dossier the judge reads, so the
+// submitted bundle is exactly the game the screenshots show.
+// Depths are timed and step-counted in the ledger panel, the exit gate
+// opens once enough shards are held, and every run is seeded so a replay
+// of the same seed walks the same corridors.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
